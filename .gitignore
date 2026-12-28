@@ -1,0 +1,19 @@
+
+# Virtual environments
+venv/
+test_env/
+.env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
